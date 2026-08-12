@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CFC prototype</title>
+
+  <!-- Vallejo build surface — link these two committed files; never add Tailwind/Bootstrap/any framework. -->
+  <link rel="stylesheet" href="vallejo/dist/tokens.css">    <!-- design tokens: CSS custom properties (var(--…)) -->
+  <link rel="stylesheet" href="vallejo/dist/vallejo.css">    <!-- component classes: .btn, .card, .badge-… -->
+
+  <!--
+    HOW TO BUILD ON VALLEJO
+    1. Use the component classes (.btn .btn-primary .btn-md, .card, .badge-success, …) — copy canonical
+       snippets from vallejo/llms-components.txt. States are native CSS: :hover / :focus-visible / [disabled].
+    2. Only use values via var(--token) (see vallejo/llms-tokens.txt). NEVER hardcode a hex/size.
+    3. One Primary (blue) action per view. Sentence case. Verb-first labels. No emoji.
+    4. Mono (JetBrains Mono) for VIN / lot # / bid / timestamps.
+    Read AGENTS.md at the repo root first.
+  -->
+
+  <style>
+    /* Minimal page reset using Vallejo tokens. */
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--text-primary);
+      background: var(--surface-canvas);
+    }
+    .page { max-width: 1200px; margin: 0 auto; padding: var(--space-8) var(--space-6); }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>CFC prototype</h1>
+    <p>Built on the Vallejo design system. Link <code>vallejo/dist/tokens.css</code> +
+       <code>vallejo/dist/vallejo.css</code>, then assemble from the component snippets in
+       <code>vallejo/llms-components.txt</code>.</p>
+  </main>
+</body>
+</html>
