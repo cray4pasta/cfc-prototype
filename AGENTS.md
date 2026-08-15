@@ -21,3 +21,10 @@ Static HTML/CSS prototype built on the **Vallejo** design system (Copart's produ
 ## Pages
 
 Add new pages as sibling `.html` files linking the same two stylesheets (see `index.html`).
+
+## Cursor Cloud specific instructions
+
+- Pure static site: there is **no** `package.json`, lockfile, build step, or test/lint tooling. Nothing needs to be installed to develop or run it.
+- Serve it with any static file server from the repo root. `python3 -m http.server 8000` (Python is preinstalled, no download) is the most reliable; `npx serve .` (per `README.md`) also works but pulls the `serve` package.
+- "Running the app" = serving the folder and opening a page (e.g. `http://localhost:8000/index.html`). There is no backend, no hot-reload — just re-request the page after editing HTML/CSS.
+- No automated tests or linters exist; verification is visual (open the page in a browser and confirm Vallejo components/tokens render).
